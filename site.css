@@ -151,7 +151,26 @@ address a { text-decoration-color: #6a6254; }
   nav { gap: 0 .95rem; font-size: .86rem; }
   .top-inner { flex-direction: column; align-items: flex-start; gap: 0; padding-block: .6rem 0; }
   html { scroll-padding-top: 1rem; }
-  .facts li { flex-basis: 100%; padding-left: 0 !important; border-left: 0 !important; }
-  .facts li + li { border-top: 1px solid var(--rule); }
+  .hero { padding-top: .95rem; }
+  .hero .now { margin-bottom: .8rem; }
+  .hero h1 { margin-bottom: .65rem; }
+  .hero .standfirst { margin-bottom: .75rem; }
+  .hero .lede { margin-bottom: .65rem; }
+  .facts { margin-block: .8rem .85rem; }
+  .facts li {
+    flex-basis: 100%;
+    display: grid;
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: .65rem;
+    padding: .45rem 0;
+  }
+  .facts li + li {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+  }
+  .facts b { margin-bottom: 0; }
+  .actions { row-gap: .5rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
